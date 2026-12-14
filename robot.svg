@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 310">
+<defs>
+<linearGradient id="w" x2=".35" y2="1"><stop stop-color="white"/><stop offset=".6" stop-color="#f2f4ff"/><stop offset="1" stop-color="#b1b5ff"/></linearGradient>
+<linearGradient id="b" x2=".2" y2="1"><stop stop-color="#35336a"/><stop offset="1" stop-color="#121037"/></linearGradient>
+<g id="mail"><rect width="64" height="46" rx="10" fill="currentColor"/><path d="M4 6L27 25Q32 29 37 25L60 6" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="4"/></g>
+<path id="star" fill="#ffdf65" d="M0 -15Q2 -2 13 0Q2 2 0 15Q-2 2 -13 0Q-2 -2 0 -15"/>
+</defs>
+<circle cx="238" cy="162" r="141" fill="#fff" opacity=".07"/>
+<ellipse cx="225" cy="164" rx="211" ry="84" transform="rotate(-16 225 164)" fill="none" stroke="white" stroke-opacity=".55" stroke-width="2" stroke-dasharray="6 7"/>
+<use href="#star" x="112" y="67"/><use href="#star" x="378" y="217"/><use href="#star" x="310" y="40"/>
+<use href="#mail" color="#ffb638" transform="translate(35 133) rotate(-18)"/><use href="#mail" color="#30e3be" transform="translate(361 58) rotate(16)"/>
+<ellipse cx="222" cy="288" rx="72" ry="8" fill="#321589" opacity=".3"/>
+<g transform="rotate(8 230 155)" stroke="#332475" stroke-width="5">
+<rect x="177" y="167" width="107" height="98" rx="49" fill="url(#w)"/>
+<ellipse cx="155" cy="221" rx="20" ry="34" transform="rotate(39 155 221)" fill="url(#w)"/>
+<ellipse cx="307" cy="189" rx="20" ry="36" transform="rotate(34 307 189)" fill="url(#w)"/>
+<path d="M230 76V40"/><circle cx="230" cy="37" r="12" fill="#ffca41"/>
+<rect x="122" y="105" width="216" height="55" rx="22" fill="#ffbb32"/>
+<rect x="137" y="64" width="186" height="133" rx="56" fill="url(#w)"/>
+<rect x="153" y="85" width="154" height="91" rx="40" fill="url(#b)"/>
+<path d="M190 118v18M270 118v18" stroke="#64fff0" stroke-width="12" stroke-linecap="round"/>
+<path d="M215 138q15 19 30 0" stroke="#64fff0" fill="none" stroke-linecap="round"/>
+<path d="M174 150h13M273 150h13" stroke="#ff8ba5" stroke-linecap="round"/>
+<path d="M233 206l-18 23h14l-3 15 19-24h-14z" fill="#7854ff" stroke="none"/></g></svg>
